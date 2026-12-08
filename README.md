@@ -26,7 +26,9 @@ only, so it's safe to put on your profile.
 
 <br />
 
-<img src="docs/screenshots/hero.png" width="100%" alt="A 3D isometric calendar of daily Claude Code token usage — each cube's height and color scale with that day's tokens, with a hero stat and per-model split." />
+<img src="docs/screenshots/hero.png" width="100%" alt="A 3D isometric calendar of daily Claude Code token usage, rendered from synthetic sample data — each cube's height and color scale with that day's tokens, with a hero stat and per-model split." />
+
+<sub>Demo card — rendered from synthetic sample data ([`examples/sample-usage.json`](examples/sample-usage.json)).</sub>
 
 </div>
 
@@ -72,6 +74,8 @@ renders identically everywhere.
   (macOS · Linux · Windows), Node ≥ 22.
 
 ## 📸 Themes
+
+All four are rendered from the same synthetic sample data ([`examples/sample-usage.json`](examples/sample-usage.json)).
 
 <table>
 <tr>

@@ -12,7 +12,7 @@ only, so it's safe to put on your profile.
 
 [![CI](https://github.com/convenientlymike/claude-usage-graph/actions/workflows/ci.yml/badge.svg)](https://github.com/convenientlymike/claude-usage-graph/actions/workflows/ci.yml)
 &nbsp;
-[![npm](https://img.shields.io/npm/v/claude-usage-graph?logo=npm&color=CB3837&labelColor=09090F)](https://www.npmjs.com/package/claude-usage-graph)
+[![Version](https://img.shields.io/github/package-json/v/convenientlymike/claude-usage-graph?label=version&color=6366F1&labelColor=09090F)](CHANGELOG.md)
 &nbsp;
 [![License: MIT](https://img.shields.io/badge/License-MIT-22D3EE.svg?labelColor=09090F)](LICENSE)
 &nbsp;
@@ -91,12 +91,11 @@ All four are rendered from the same synthetic sample data ([`examples/sample-usa
 ## 🚀 Quickstart
 
 ```bash
-# Run it without installing (from GitHub):
+# Run it straight from GitHub, nothing to install:
 npx github:convenientlymike/claude-usage-graph --png --stats
 
-# Or install globally:
-npm i -g claude-usage-graph         # then: claude-usage-graph --png
-claude-usage-graph --theme github -o card.svg --png
+# Another theme and file name:
+npx github:convenientlymike/claude-usage-graph --theme github -o card.svg --png
 ```
 
 By default it reads `~/.claude/projects` (where Claude Code stores session transcripts)

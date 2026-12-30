@@ -14,6 +14,9 @@ All notable changes to claude-usage-graph are documented here. The format is bas
   `--cost off` hides it; `--stats` prints it. New exports: `computeCost`, `rateFor`,
   `fmtUSD`, `Rate`, `CostBreakdown`. Playground gains a show/hide cost toggle.
 
+### Changed
+- README: every command runs from GitHub with `npx`; the npm badge is now a version badge.
+
 ## [0.1.0] — 2026-06-12
 
 Initial release.
